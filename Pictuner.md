@@ -2,7 +2,7 @@
 * ピクチャの表示方法に様々な追加機能や便利機能を追加します。ピクチャをメインにゲーム画面を作っているゲーム制作者向けのプラグインです。
 
 # 最新バージョン
-[ver 1.0.0](https://github.com/huuzin-github/rpgmakermz/blob/da3bd454681592fa04b1a79ffdac1cca8832910b/ZinPictuner.js)
+[ver 1.0.0](https://raw.githubusercontent.com/huuzin-github/rpgmakermz/main/ZinPictuner.js)
 
 # 特徴
 * 全ての専用コマンドでカンマ区切り(2,3)や連番(2-7)指定ができます。もちろん、変数指定(\V[n])とも組み合わせ可能です。
