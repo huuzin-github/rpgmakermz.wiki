@@ -7,7 +7,7 @@ https://qiita.com/Nanashia/items/779e2f52637d7adefe4a
 https://forums.rpgmakerweb.com/index.php?threads/removing-font-blur.75294/#post-708149
 
 # 最新バージョン
-[ver 1.1.0](https://raw.githubusercontent.com/huuzin-github/rpgmakermz/main/ZinDotText.js)
+[ver 1.0.1](https://raw.githubusercontent.com/huuzin-github/rpgmakermz/main/ZinDotText.js)
 
 # 使用方法
 1. プラグインをONにしてください。
