@@ -12,5 +12,5 @@
 2. 好みに合わせてプラグインパラメータを調整してください。
 
 # ライセンス形態
-[こちら](https://github.com/huuzin-github/rpgmakermz/wiki/%E8%91%97%E4%BD%9C%E6%A8%A9%E3%81%A8%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9%E8%A1%A8%E8%A8%98(Copyright-and-License-Notices))を参照ください。
+[こちら](https://github.com/huuzin-github/rpgmakermz/wiki/License-Notices#rpg%E3%83%84%E3%82%AF%E3%83%BC%E3%83%AB%E3%81%AE%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3)を参照ください。
 
